@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tillpass-state.json
+.orchestrator-state.json
+*.log
+*.tgz
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.tmp

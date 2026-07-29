@@ -1,0 +1,80 @@
+{
+  "name": "tillpass",
+  "version": "1.0.0",
+  "description": "CLI that loops Claude implementation with Codex code review until the diff passes",
+  "type": "module",
+  "bin": {
+    "tillpass": "./dist/tillpass.js"
+  },
+  "files": [
+    "assets",
+    "dist",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "review-existing": "node dist/review-existing-thread.js",
+    "send-feedback": "node dist/send-claude-feedback.js",
+    "start": "node dist/tillpass.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "tillpass",
+    "claude",
+    "claude-code",
+    "claude-agent-sdk",
+    "anthropic",
+    "codex",
+    "openai-codex",
+    "openai",
+    "ai",
+    "llm",
+    "ai-agent",
+    "ai-agents",
+    "agentic",
+    "multi-agent",
+    "agent-loop",
+    "agent-orchestration",
+    "code-review",
+    "automated-code-review",
+    "cli",
+    "developer-tools",
+    "devtools",
+    "typescript",
+    "git",
+    "diff-review",
+    "sandbox",
+    "automation",
+    "coding-agent",
+    "pair-programming",
+    "implement-and-review"
+  ],
+  "author": "Dipesh Walia",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dipeshwalia/tillpass.git"
+  },
+  "homepage": "https://github.com/dipeshwalia/tillpass#readme",
+  "bugs": {
+    "url": "https://github.com/dipeshwalia/tillpass/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.220",
+    "@openai/codex-sdk": "^0.146.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^7.0.2",
+    "vitest": "^3.2.7"
+  }
+}
