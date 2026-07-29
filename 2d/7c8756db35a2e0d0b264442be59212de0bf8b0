@@ -1,0 +1,27 @@
+package.json
+  s_55cf543914f709::t_4a7ad83eb839a6 8,26,60-67,70,74
+  s_55cf543914f709::t_355c75bc53e372 5-7
+  s_55cf543914f709::t_adf2ac25a78b9e 9-11,23-25
+  s_55cf543914f709::t_ecc2beb4047b4d 27-29,57-59
+  s_55cf543914f709::t_44ef6d36af2b8f 68-69
+  s_55cf543914f709::t_3be9e7afb466e4 71-73
+  s_55cf543914f709::t_f651d9e7e59f02 75-77
+package-lock.json
+  s_55cf543914f709::t_b43ca430f7512e 1-2303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "2d7c8756db35a2e0d0b264442be59212de0bf8b0",
+  "prompts": {},
+  "sessions": {
+    "s_55cf543914f709": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "acf89997-4133-4a77-9e59-e0bc8b5f67de",
+        "model": "grok-4.5"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
